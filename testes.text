@@ -1,0 +1,49 @@
+#RESULTADOS/TESTES 
+
+ #1)Escolha uma opcão: 1
+#Nome da tarefa: Hugo
+#Tarefa 'Hugo' criada com sucesso!
+
+#=== TASK MANAGER v1.0 ===
+#1 - Criar tarefa
+#2 - Listar tarefas
+#3 - Buscar tarefa
+#4 - Sair
+
+#2)Escolha uma opcão: 1
+#Nome da tarefa:
+#Nome da tarefa não pode ser vazio!
+
+#=== TASK MANAGER v1.0 ===
+#1 - Criar tarefa
+#2 - Listar tarefas
+#3 - Buscar tarefa
+#4 - Sair
+
+#3)Escolha uma opcão: 9
+#Opção invalida! Digite 1,2,3 ou 4
+
+#=== TASK MANAGER v1.0 ===
+#1 - Criar tarefa
+#2 - Listar tarefas
+#3 - Buscar tarefa
+#4 - Sair
+
+#4)Escolha uma opcão: 2
+#nenhuma tarefa registrada ainda
+
+#=== TASK MANAGER v1.0 ===
+#1 - Criar tarefa
+#2 - Listar tarefas
+#3 - Buscar tarefa
+#4 - Sair
+
+#5)Escolha uma opcão: 2
+#Você tem 3 tarefa(s)
+#Suas tarefas:
+#1. Estudar Python
+#2. assistir tv
+#3. trabalhar o dia todo
+
+#6)Escolha uma opcão: 3
+#Até logo!
